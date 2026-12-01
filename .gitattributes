@@ -1,0 +1,2 @@
+# Signed documents must stay byte-for-byte identical; never convert line endings.
+documents/** -text

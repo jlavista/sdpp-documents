@@ -7,7 +7,7 @@ published under the selector `pq1`, the same key that signs the samples on sdpp.
 When you push a new or changed file to `documents/` on `main`, the
 [Sign documents](.github/workflows/sign-documents.yml) workflow:
 
-1. **Downloads the `sdpp` command-line tool** (version 0.3.0) from <https://sdpp.net/downloads.html#cli>
+1. **Downloads the `sdpp` command-line tool** (version 0.3.1) from <https://sdpp.net/downloads.html#cli>
    and checks its SHA-256 checksum before running it.
 2. **Signs** each new or changed file with the `pq1._sdpp.sdpp.net` key and deletes the temporary key file.
    - **16 formats get the signature embedded directly inside the file** (no separate `.sdpp` file):
